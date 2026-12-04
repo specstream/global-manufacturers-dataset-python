@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+by_country.csv
+by_trade.csv
+.pytest_cache/
